@@ -32,4 +32,4 @@ Luego abrir [http://localhost:3000](http://localhost:3000) en el navegador.
 
 ## Contacto
 
-Héctor Uriel Taño Fernández — [urielht46@gmail.com](mailto:urielht46@gmail.com)
+Hector Uriel Taño Fernandez — [urielht46@gmail.com](mailto:urielht46@gmail.com)
